@@ -1,0 +1,10 @@
+.env
+stores/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+*.pdf
+adapters/
+models/

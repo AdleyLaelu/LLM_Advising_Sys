@@ -1,0 +1,13 @@
+streamlit==1.37.0
+python-dotenv==1.0.1
+langchain==0.2.14
+langchain-community==0.2.11
+langchain-openai==0.1.17
+langchain-chroma==0.1.2
+chromadb==0.5.5
+sentence-transformers==3.0.1
+pypdf==4.3.1
+langchain-huggingface
+langchain-text-splitters
+requests
+mlx-lm  # Apple Silicon only, for the LoRA College Agent
